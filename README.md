@@ -16,12 +16,12 @@ These are published under my own name. The source is private, so the links go to
 
 ## Open source
 
-- [Validator](https://github.com/anderscheow/Validator): validates the text inside a `TextInputLayout` on Android.
-- [WhatsNew](https://github.com/anderscheow/WhatsNew): shows new features to users after an app update on Android.
-- [whats_new](https://pub.dev/packages/whats_new): the same idea for Flutter.
+- [Validator](https://github.com/anderscheow/Validator): validates the text inside a `TextInputLayout` on Android. ![Validator stars](https://img.shields.io/github/stars/anderscheow/Validator?style=flat-square&color=9a3b1b&labelColor=57534e)
+- [WhatsNew](https://github.com/anderscheow/WhatsNew): shows new features to users after an app update on Android. ![WhatsNew stars](https://img.shields.io/github/stars/anderscheow/WhatsNew?style=flat-square&color=9a3b1b&labelColor=57534e)
+- [whats_new](https://pub.dev/packages/whats_new): the same idea for Flutter. ![whats_new on pub.dev](https://img.shields.io/pub/v/whats_new?style=flat-square&color=9a3b1b&labelColor=57534e&label=pub.dev)
 
 Flutter plugins I forked and keep working:
 
-- [add_2_calendar_plus](https://pub.dev/packages/add_2_calendar_plus)
-- [whatsapp_stickers_plus](https://pub.dev/packages/whatsapp_stickers_plus)
-- [jailbreak_root_detection_plus](https://pub.dev/packages/jailbreak_root_detection_plus)
+- [add_2_calendar_plus](https://pub.dev/packages/add_2_calendar_plus) ![add_2_calendar_plus on pub.dev](https://img.shields.io/pub/v/add_2_calendar_plus?style=flat-square&color=9a3b1b&labelColor=57534e&label=pub.dev)
+- [whatsapp_stickers_plus](https://pub.dev/packages/whatsapp_stickers_plus) ![whatsapp_stickers_plus on pub.dev](https://img.shields.io/pub/v/whatsapp_stickers_plus?style=flat-square&color=9a3b1b&labelColor=57534e&label=pub.dev)
+- [jailbreak_root_detection_plus](https://pub.dev/packages/jailbreak_root_detection_plus) ![jailbreak_root_detection_plus on pub.dev](https://img.shields.io/pub/v/jailbreak_root_detection_plus?style=flat-square&color=9a3b1b&labelColor=57534e&label=pub.dev)
