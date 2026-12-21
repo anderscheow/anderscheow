@@ -2,7 +2,7 @@
 
 Mobile team lead at Gamer2Gamer Sdh Bhd. I write Kotlin, Swift and Flutter, and I still code every day.
 
-More detail, with screenshots, is at [anderscheow.github.io](https://anderscheow.github.io).
+More detail, with screenshots, is at [anderscheow.github.io](https://anderscheow.github.io). I am also on [LinkedIn](https://www.linkedin.com/in/anders-cheow-b59882111).
 
 ## Apps
 
